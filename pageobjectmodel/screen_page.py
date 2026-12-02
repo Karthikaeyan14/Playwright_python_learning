@@ -14,8 +14,9 @@ class Screen:
         search_box.press("Enter")
 
 
-    def valid_product(self):
-        return self.page.locator("//div[@class='card'] //b").all_text_contents()
+    def valid_product(self,product_name):
+        return self.page.locator(".card-body h5 b").filter(has_text=product_name)
+        #return self.page.locator("#res")
 
     def no_product(self):
         return self.page.locator("//div[@aria-label='No Products Found']")
