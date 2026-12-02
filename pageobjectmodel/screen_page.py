@@ -34,3 +34,10 @@ class Screen:
 
     def message_occur(self):
         return self.product_add
+    
+    
+    def cart_no(self):
+        return self.page.get_by_role("button", name="Cart 1")
+    
+    def cart_button(self):
+        self.page.get_by_role("button", name="Cart 1").click()

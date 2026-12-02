@@ -57,3 +57,4 @@ def test_add_product(page:Page):
     screen.search_product('ZARA COAT 3')
     screen.click_add()
     expect(screen.message_occur()).to_be_visible()
+    expect(screen.cart_no()).to_contain_text("1")
